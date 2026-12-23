@@ -1,6 +1,6 @@
 displayNames:
   slh: txʷəlšucid
-  en: Twelshootseed
+  en: Twulshootseed
 android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-slh?channel=nightly&platform=mobile
@@ -10,11 +10,11 @@ android:
       default: |
         q w ə š t y u i o p [ ]
         a s d ʔ g h ǰ k l ɬ ' \
-        \s{shift} § x̌ x c č b n m , . / \s{backspace}
+        \s{shift} x̌ x c č b n m , . / \s{backspace}
       shift: |
         qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
         qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
-        \s{shift} ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{backspace}
+        \s{shift} x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{backspace}
   tablet-600:
     layers:
       default: |
