@@ -1,0 +1,318 @@
+displayNames:
+  slh: txʷəlšucid
+  en: Twelshootseed
+android:
+  config:
+    spellerPackageKey: https://pahkat.uit.no/main/packages/speller-slh?channel=nightly&platform=mobile
+    spellerPath: slh.bhfst
+  primary:
+    layers:
+      default: |
+        q w ə š t y u i o p [ ]
+        a s d ʔ g h ǰ k l ɬ ' \
+        \s{shift} § x̌ x c č b n m , . / \s{backspace}
+      shift: |
+        qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
+        qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+        \s{shift} ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{backspace}
+  tablet-600:
+    layers:
+      default: |
+        q w ə š t y u i o p [ ]
+        a s d ʔ g h ǰ k l ɬ ' \
+        \s{shift} § x̌ x c č b n m , . / \s{backspace}
+      shift: |
+        qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
+        qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+        \s{shift} ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{backspace}
+iOS:
+  config:
+    spellerPackageKey: https://pahkat.uit.no/main/packages/speller-slh?channel=nightly&platform=mobile
+    spellerPath: slh.bhfst
+  primary:
+    layers:
+      default: |
+        q w ə š t y u i o p [ ]
+        a s d ʔ g h ǰ k l ɬ ' \
+        \s{shift:1.25} \s{spacer:0.25} § x̌ x c č b n m \s{spacer:0.25} \s{backspace:1.25}
+      shift: |
+        qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
+        qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+        \s{shift:1.25} \s{spacer:0.25} ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ \s{spacer:0.25} \s{backspace:1.25}
+      symbols-1: |
+        1 2 3 4 5 6 7 8 9 0
+        - / : ; ( ) kr & @ "
+        \s{shiftSymbols} \s{spacer:0.25} . , ? ! ' \s{spacer:0.25} \s{backspace}
+      symbols-2: |
+        [ ] { } # % ^ * + =
+        _ \ | ~ < > € $ £ •
+        \s{shiftSymbols} \s{spacer:0.25} . , ? ! ' \s{spacer:0.25} \s{backspace}
+  iPad-9in:
+    layers:
+      default: |
+        \s{"`":0.75}  q w ə š t y u i o p [ ] \s{backspace:1.25}
+        \s{shift}     a s d ʔ g h ǰ k l ɬ ' \ \s{shift}
+        \s{spacer:0.5}  § x̌ x c č b n m , . \s{spacer:0.5} \s{return:2}
+      shift: |
+        \s{"@":0.75}  qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { } \s{backspace:1.25}
+        \s{shift}     qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " | \s{shift}
+        \s{spacer:0.5}  ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{spacer:0.5} \s{return:2}
+      alt: |
+        \s{"@":0.75}  1 2 3  4 5 6 7 8 9 0 å \s{backspace:1.25}
+        \s{shift}     % # kr & * ( ) ' " ø æ \s{shift}
+        \s{spacer:0.5}  q w  x - = / ; : ! ? \s{spacer:0.5} \s{return:2}
+      alt+shift: |
+        \s{"@":0.75}  1 2 3  4 5 6 7 8 9 0 Å \s{backspace:1.25}
+        \s{shift}     % # kr & * ( ) ' " Ø Æ \s{shift}
+        \s{spacer:0.5}  Q W  X - = / ; : ! ? \s{spacer:0.5} \s{return:2}
+      symbols-1: |
+        \s{spacer:0.75} 1 2 3 4 5 6 7 8 9 0 ` \s{backspace:1.25}
+        \s{shiftSymbols} @ # kr & * ( ) ' " + • \s{shiftSymbols}
+        \s{spacer:1.5} % _ - = / ; : , . \s{spacer:0.5} \s{return:2}
+      symbols-2: |
+        \s{spacer:0.75}  1 2 3 4 5 6 7 8 9 0 ´ \s{backspace:1.25}
+        \s{shiftSymbols} € $ £ ^ [ ] { } — ° … \s{shiftSymbols}
+        \s{spacer:1.5}    § | ~ ≠ \ < > ! ?    \s{spacer:0.5} \s{return:2}
+  iPad-12in:
+    layers:
+      default: |
+        ' 1 2 3 4 5 6 7 8 9 0 + ´ \s{backspace:1.5}
+        \s{spacer:1.5} q w ə š t y u i o p [ ] \
+        \s{caps:1.75} a s d ʔ g h ǰ k l ɬ ' \s{return:1.75}
+        \s{shift:1.25} § x̌ x c č b n m , . - \s{shift:2.25}
+      shift: |
+        § ! " # kr % & / ( ) = ? ` \s{backspace:1.5}
+        \s{spacer:1.5} qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { } |
+        \s{caps:1.75} qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " \s{return:1.75}
+        \s{shift:1.25} ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{shift:2.25}
+      alt: |
+        § ! " # kr % & / ( ) = ? ` \s{backspace:1.5}
+        \s{spacer:1.5} q w e r t y u i o p å ŋ đ
+        \s{caps:1.75} a s d f g h j k l ö ä \s{return:1.75}
+        \s{shift:1.25} < z x c v b n m ; : _ \s{shift:2.25}
+      alt+shift: |
+        § ! " # kr % & / ( ) = ? ` \s{backspace:1.5}
+        \s{spacer:1.5} Q W E R T Y U I O P Å Ŋ Đ
+        \s{caps:1.75} A S D F G H J K L Ö Ä \s{return:1.75}
+        \s{shift:1.25} > Z X C V B N M ; : _ \s{shift:2.25}
+      symbols-1: |
+        ` 1 2 3 4 5 6 7 8 9 0 < > \s{backspace:1.5}
+        \s{spacer:1.5} [ ] { } # % ^ * + = \ | ~
+        \s{spacer:1.75} - / : ; ( ) kr & @ $ £ \s{return:1.75}
+        \s{spacer:3.25} … . , ? ! ' " _ € \s{spacer:2.25}
+macOS:
+  primary:
+    layers:
+      cmd+alt: |
+        ` ¡ ™ £ ¢ § ˆ ¶ • ª º – ≠
+          œ ˙ ´ ® þ ¥ ¨ ’ ø , “ ‘
+          ¯ ß ð ƒ © ˍ ˝ ˚ - … æ «
+        § ’ . ¸ ˇ ˘ ˜ ˛ ≤ ≥ ÷
+      default: |
+        ` 1 2 3 4 5 6 7 8 9 0 - =
+          q w ə š t y u i o p [ ]
+          a s d ʔ g h ǰ k l ɬ ' \
+        ` x̌ x c č b n m , . /
+      shift: |
+        ~ ! @ # $ % ^ & * ( ) _ +
+          qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
+          qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+        ´ x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ?
+      caps: |
+        ` 1 2 3 4 5 6 7 8 9 0 - =
+          Q W E R T Y U I O P [ ]
+          A S D F G H J K L ; ' \
+        § Z X C V B N M , . /
+      alt: |
+        ` ə̀ ə́ ʹ ¢ § ˆ ¶ • ì í – ≠
+          x\u{323} ˙ ´ r ù ú ¨ ʼ ǃ , “ ‘
+          ¯ à á f © ˍ ˝ ˚ - … g\u{323} «
+        § ˀ . ¸ ˇ ˘ ˜ ˛ ; . ÷
+      alt+shift: |
+        \u{300} ⁄       €       ‹       ›       †       \u{302} ‡       °       · ‚       — ±
+                X\u{323}       \u{307} \u{301} R       Þ       \u{30F} \u{308} \u{31B} Ø \u{326} ” ’
+                \u{304} \u{311} ᴇ       \u{330} \u{331} \u{30B} \u{30A} \u{335} — № G\u{323}       »
+        ±       \u{309} \u{323} \u{327} \u{30C} \u{306} \u{303} \u{328} „       ʔ ¿
+      ctrl: |
+        ` 1 2 3 4 5 6 7 8 9 0 \u{1F} =
+        \u{11} \u{17} \u{5} \u{12} \u{14} \u{19} \u{15} \u{9} \u{F} \u{10} \u{1B} \u{1D}
+        \u{1} \u{13} \u{4} \u{6} \u{7} \u{8} \u{A} \u{B} \u{C} ; ' \u{1C}
+        0 \u{1A} \u{18} \u{3} \u{16} \u{2} \u{E} \u{D} , . /
+      cmd: |
+        ` 1 2 3 4 5 6 7 8 9 0 - =
+          q w e r t y u i o p [ ]
+          a s d f g h j k l ; ' \
+        ` z x c v b n m , . /
+      cmd+shift: |
+        ~ ! @ # $ % ^ & * ( ) _ +
+          Q W E R T Y U I O P { }
+          A S D F G H J K L : " |
+        ~ Z X C V B N M < > ?
+      alt+caps: |
+        ` ¡ ™ £ ¢ § ˆ ¶ • ª º – ≠
+        Œ ˙ ´ ® Þ ¥ ¨ ʼ Ø , “ ‘
+        ¯ SS Ð ƒ © ˍ ˝ ˚ - … Æ «
+        § ˀ . ¸ ˇ ˘ ˜ ˛ ≤ ≥ ÷
+  space:
+    default: \u{A0}
+    alt: \u{A0}
+    alt+shift: \u{A0}
+    cmd+alt: \u{A0}
+    alt+caps: \u{A0}
+  deadKeys:
+    default: ['`']
+    shift: ['´']
+    alt: ['`', '´']
+
+windows:
+  config:
+    locale: slh-Latn-US
+  primary:
+    layers:
+      default: |
+        ` 1 2 3 4 5 6 7 8 9 0 - =
+          q w ə š t y u i o p [ ]
+          a s d ʔ g h ǰ k l ɬ ' \
+        ` x̌ x c č b n m , . /
+      shift: |
+        ~ ! @ # $ % ^ & * ( ) _ +
+          qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
+          qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+        ´ x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ?
+      caps: |
+        ` 1 2 3 4 5 6 7 8 9 0 - =
+          Q W E R T Y U I O P [ ]
+          A S D F G H J K L ; ' \
+        § Z X C V B N M , . /
+      alt: |
+        ` ə̀ ə́ ʹ ¢ § ˆ ¶ • ì í – ≠
+          x\u{323} ˙ ´ r ù ú ¨ ʼ ǃ , “ ‘
+          ¯ à á f © ˍ ˝ ˚ - … g\u{323} «
+        § ˀ . ¸ ˇ ˘ ˜ ˛ ; . ÷
+      alt+shift: |
+        \u{300} ⁄       €       ‹       ›       †       \u{302} ‡       °       · ‚       — ±
+                X\u{323}       \u{307} \u{301} R       Þ       \u{30F} \u{308} \u{31B} Ø \u{326} ” ’
+                \u{304} \u{311} ᴇ       \u{330} \u{331} \u{30B} \u{30A} \u{335} — № G\u{323}       »
+        ±       \u{309} \u{323} \u{327} \u{30C} \u{306} \u{303} \u{328} „       ʔ ¿
+      ctrl: |
+        ` 1 2 3 4 5 6 7 8 9 0 \u{1F} =
+        \u{11} \u{17} \u{5} \u{12} \u{14} \u{19} \u{15} \u{9} \u{F} \u{10} \u{1B} \u{1D}
+        \u{1} \u{13} \u{4} \u{6} \u{7} \u{8} \u{A} \u{B} \u{C} ; ' \u{1C}
+        0 \u{1A} \u{18} \u{3} \u{16} \u{2} \u{E} \u{D} , . /
+      alt+caps: |
+        ` ¡ ™ £ ¢ § ˆ ¶ • ª º – ≠
+        Œ ˙ ´ ® Þ ¥ ¨ ʼ Ø , “ ‘
+        ¯ SS Ð ƒ © ˍ ˝ ˚ - … Æ «
+        § ˀ . ¸ ˇ ˘ ˜ ˛ ≤ ≥ ÷
+  space:
+    alt: \u{A0}
+    alt+shift: \u{A0}
+    cmd+alt: \u{A0}
+    alt+caps: \u{A0}
+  deadKeys:
+    default: ['`']
+    shift: ['´']
+    alt: ['`', '´']
+
+transforms:
+  '`':
+    ' ': '`'
+    'a': 'à'
+    'A': 'À'
+    'e': 'è'
+    'E': 'È'
+    'i': 'ì'
+    'I': 'Ì'
+    'n': 'ǹ'
+    'N': 'Ǹ'
+    'o': 'ò'
+    'O': 'Ò'
+    'u': 'ù'
+    'U': 'Ù'
+    'w': 'ẁ'
+    'W': 'Ẁ'
+    'y': 'ỳ'
+    'Y': 'Ỳ'
+  '´':
+    ' ': '´'
+    'a': 'á'
+    'A': 'Á'
+    'å': 'ǻ'
+    'Å': 'Ǻ'
+    'æ': 'ǽ'
+    'Æ': 'Ǽ'
+    'c': 'ć'
+    'C': 'Ć'
+    'e': 'é'
+    'E': 'É'
+    'g': 'ǵ'
+    'G': 'Ǵ'
+    'i': 'í'
+    'I': 'Í'
+    'k': 'ḱ'
+    'K': 'Ḱ'
+    'l': 'ĺ'
+    'L': 'Ĺ'
+    'm': 'ḿ'
+    'M': 'Ḿ'
+    'n': 'ń'
+    'N': 'Ń'
+    'o': 'ó'
+    'O': 'Ó'
+    'ø': 'ǿ'
+    'Ø': 'Ǿ'
+    'p': 'ṕ'
+    'P': 'Ṕ'
+    'r': 'ŕ'
+    'R': 'Ŕ'
+    's': 'ś'
+    'S': 'Ś'
+    'u': 'ú'
+    'U': 'Ú'
+    'w': 'ẃ'
+    'W': 'Ẃ'
+    'y': 'ý'
+    'Y': 'Ý'
+    'z': 'ź'
+    'Z': 'Ź'
+
+longpress:
+  a: á à A
+  ə: E e é è ə́ ə̀
+  ʔ: f F
+  i: í ì I
+  o: ó ò O
+  u: ú ù U
+  b: bʼ B
+  c: cʼ C
+  č: čʼ v V
+  d: dᶻ D
+  g: gʷ G
+  ǰ: j J
+  k: kʼ kʷ kʷʼ K
+  l: lʼ ɬ ƛʼ L
+  ɬ: ƛʼ
+  m: mʼ M
+  n: nʼ N
+  p: pʼ P
+  q: qʼ qʷ qʷʼ Q
+  s: š S
+  š: r R
+  t: tʼ T
+  w: wʼ W ʷ
+  x: xʷ x̌ x̌ʷ X
+  x̌: x̌ʷ z Z
+  y: yʼ Y
+  '%': ‰ ∞
+  '=': ≠ ≈
+  '-': • – —
+  '&': §
+  '?': ¿
+  '!': ¡
+  '.': ', ; : ? ! ¿ ¡'
+  '"': „ “ ” « »
+  "'": ‚ ‘ ’
+keyNames:
+  space: ʔəsxʷəcab
+  return: ɬawʼttʼəd
+
