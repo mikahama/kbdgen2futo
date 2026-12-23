@@ -1,0 +1,229 @@
+name: Twulshootseed
+languages:
+- slh
+rows:
+- letters:
+  - type: case
+    normal:
+    - q
+    - qʼ
+    - qʷ
+    - qʷʼ
+    - Q
+    shifted: qʼ
+  - type: case
+    normal:
+    - w
+    - wʼ
+    - W
+    - ʷ
+    shifted: wʼ
+  - type: case
+    normal:
+    - ə
+    - E
+    - e
+    - é
+    - è
+    - ə́
+    - ə̀
+    shifted: qʷʼ
+  - type: case
+    normal:
+    - š
+    - r
+    - R
+    shifted: √
+  - type: case
+    normal:
+    - t
+    - tʼ
+    - T
+    shifted: tʼ
+  - type: case
+    normal:
+    - y
+    - yʼ
+    - Y
+    shifted: yʼ
+  - type: case
+    normal:
+    - u
+    - ú
+    - ù
+    - U
+    shifted: U
+  - type: case
+    normal:
+    - i
+    - í
+    - ì
+    - I
+    shifted: kʷ
+  - type: case
+    normal:
+    - o
+    - ó
+    - ò
+    - O
+    shifted: O
+  - type: case
+    normal:
+    - p
+    - pʼ
+    - P
+    shifted: pʼ
+  - type: case
+    normal: '['
+    shifted: '{'
+  - type: case
+    normal: ']'
+    shifted: '}'
+- letters:
+  - type: case
+    normal:
+    - a
+    - á
+    - à
+    - A
+    shifted: qʷ
+  - type: case
+    normal:
+    - s
+    - š
+    - S
+    shifted: S
+  - type: case
+    normal:
+    - d
+    - dᶻ
+    - D
+    shifted: dᶻ
+  - type: case
+    normal:
+    - ʔ
+    - f
+    - F
+    shifted: F
+  - type: case
+    normal:
+    - g
+    - gʷ
+    - G
+    shifted: gʷ
+  - type: case
+    normal: h
+    shifted: H
+  - type: case
+    normal:
+    - ǰ
+    - j
+    - J
+    shifted: kʷʼ
+  - type: case
+    normal:
+    - k
+    - kʼ
+    - kʷ
+    - kʷʼ
+    - K
+    shifted: kʼ
+  - type: case
+    normal:
+    - l
+    - lʼ
+    - ɬ
+    - ƛʼ
+    - L
+    shifted: lʼ
+  - type: case
+    normal:
+    - ɬ
+    - ƛʼ
+    shifted: ƛʼ
+  - type: case
+    normal:
+    - ''''
+    - ‚
+    - ‘
+    - ’
+    shifted:
+    - '"'
+    - „
+    - “
+    - ”
+    - «
+    - »
+  - type: case
+    normal: \
+    shifted: '|'
+- letters:
+  - $shift
+  - type: case
+    normal:
+    - x̌
+    - x̌ʷ
+    - z
+    - Z
+    shifted: x̌ʷ
+  - type: case
+    normal:
+    - x
+    - xʷ
+    - x̌
+    - x̌ʷ
+    - X
+    shifted: xʷ
+  - type: case
+    normal:
+    - c
+    - cʼ
+    - C
+    shifted: cʼ
+  - type: case
+    normal:
+    - č
+    - čʼ
+    - v
+    - V
+    shifted: čʼ
+  - type: case
+    normal:
+    - b
+    - bʼ
+    - B
+    shifted: bʼ
+  - type: case
+    normal:
+    - n
+    - nʼ
+    - N
+    shifted: nʼ
+  - type: case
+    normal:
+    - m
+    - mʼ
+    - M
+    shifted: mʼ
+  - type: case
+    normal: ','
+    shifted: <
+  - type: case
+    normal:
+    - .
+    - ','
+    - ;
+    - ':'
+    - '?'
+    - '!'
+    - ¿
+    - ¡
+    shifted: '>'
+  - type: case
+    normal: /
+    shifted:
+    - '?'
+    - ¿
+  - $delete
+attributes:
+  moreKeyMode: OnlyExplicit
