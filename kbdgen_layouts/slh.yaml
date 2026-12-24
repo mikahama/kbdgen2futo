@@ -12,8 +12,8 @@ android:
         a s d ʔ g h ǰ k l ɬ ' \
         \s{shift} x̌ x c č b n m , . / \s{backspace}
       shift: |
-        qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
-        qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+        qʼ wʼ qʼʷ √ tʼ yʼ U kʷ O pʼ { }
+        qʷ S dᶻ F gʷ H kʼʷ kʼ lʼ ƛʼ " |
         \s{shift} x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{backspace}
   tablet-600:
     layers:
@@ -22,8 +22,8 @@ android:
         a s d ʔ g h ǰ k l ɬ ' \
         \s{shift} § x̌ x c č b n m , . / \s{backspace}
       shift: |
-        qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
-        qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+        qʼ wʼ qʼʷ √ tʼ yʼ U kʷ O pʼ { }
+        qʷ S dᶻ F gʷ H kʼʷ kʼ lʼ ƛʼ " |
         \s{shift} ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{backspace}
 iOS:
   config:
@@ -36,8 +36,8 @@ iOS:
         a s d ʔ g h ǰ k l ɬ ' \
         \s{shift:1.25} \s{spacer:0.25} § x̌ x c č b n m \s{spacer:0.25} \s{backspace:1.25}
       shift: |
-        qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
-        qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+        qʼ wʼ qʼʷ √ tʼ yʼ U kʷ O pʼ { }
+        qʷ S dᶻ F gʷ H kʼʷ kʼ lʼ ƛʼ " |
         \s{shift:1.25} \s{spacer:0.25} ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ \s{spacer:0.25} \s{backspace:1.25}
       symbols-1: |
         1 2 3 4 5 6 7 8 9 0
@@ -54,8 +54,8 @@ iOS:
         \s{shift}     a s d ʔ g h ǰ k l ɬ ' \ \s{shift}
         \s{spacer:0.5}  § x̌ x c č b n m , . \s{spacer:0.5} \s{return:2}
       shift: |
-        \s{"@":0.75}  qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { } \s{backspace:1.25}
-        \s{shift}     qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " | \s{shift}
+        \s{"@":0.75}  qʼ wʼ qʼʷ √ tʼ yʼ U kʷ O pʼ { } \s{backspace:1.25}
+        \s{shift}     qʷ S dᶻ F gʷ H kʼʷ kʼ lʼ ƛʼ " | \s{shift}
         \s{spacer:0.5}  ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{spacer:0.5} \s{return:2}
       alt: |
         \s{"@":0.75}  1 2 3  4 5 6 7 8 9 0 å \s{backspace:1.25}
@@ -82,8 +82,8 @@ iOS:
         \s{shift:1.25} § x̌ x c č b n m , . - \s{shift:2.25}
       shift: |
         § ! " # kr % & / ( ) = ? ` \s{backspace:1.5}
-        \s{spacer:1.5} qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { } |
-        \s{caps:1.75} qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " \s{return:1.75}
+        \s{spacer:1.5} qʼ wʼ qʼʷ √ tʼ yʼ U kʷ O pʼ { } |
+        \s{caps:1.75} qʷ S dᶻ F gʷ H kʼʷ kʼ lʼ ƛʼ " \s{return:1.75}
         \s{shift:1.25} ± x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ? \s{shift:2.25}
       alt: |
         § ! " # kr % & / ( ) = ? ` \s{backspace:1.5}
@@ -115,8 +115,8 @@ macOS:
         ` x̌ x c č b n m , . /
       shift: |
         ~ ! @ # $ % ^ & * ( ) _ +
-          qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
-          qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+          qʼ wʼ qʼʷ √ tʼ yʼ U kʷ O pʼ { }
+          qʷ S dᶻ F gʷ H kʼʷ kʼ lʼ ƛʼ " |
         ´ x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ?
       caps: |
         ` 1 2 3 4 5 6 7 8 9 0 - =
@@ -176,8 +176,8 @@ windows:
         ` x̌ x c č b n m , . /
       shift: |
         ~ ! @ # $ % ^ & * ( ) _ +
-          qʼ wʼ qʷʼ √ tʼ yʼ U kʷ O pʼ { }
-          qʷ S dᶻ F gʷ H kʷʼ kʼ lʼ ƛʼ " |
+          qʼ wʼ qʼʷ √ tʼ yʼ U kʷ O pʼ { }
+          qʷ S dᶻ F gʷ H kʼʷ kʼ lʼ ƛʼ " |
         ´ x̌ʷ xʷ cʼ čʼ bʼ nʼ mʼ < > ?
       caps: |
         ` 1 2 3 4 5 6 7 8 9 0 - =
@@ -289,13 +289,13 @@ longpress:
   d: dᶻ D
   g: gʷ G
   ǰ: j J
-  k: kʼ kʷ kʷʼ K
+  k: kʼ kʷ kʼʷ K
   l: lʼ ɬ ƛʼ L
   ɬ: ƛʼ
   m: mʼ M
   n: nʼ N
   p: pʼ P
-  q: qʼ qʷ qʷʼ Q
+  q: qʼ qʷ qʼʷ Q
   s: š S
   š: r R
   t: tʼ T
