@@ -8,7 +8,7 @@ rows:
     - q
     - qʼ
     - qʷ
-    - qʷʼ
+    - qʼʷ
     - Q
     shifted: qʼ
   - type: case
@@ -27,7 +27,7 @@ rows:
     - è
     - ə́
     - ə̀
-    shifted: qʷʼ
+    shifted: qʼʷ
   - type: case
     normal:
     - š
@@ -119,13 +119,13 @@ rows:
     - ǰ
     - j
     - J
-    shifted: kʷʼ
+    shifted: kʼʷ
   - type: case
     normal:
     - k
     - kʼ
     - kʷ
-    - kʷʼ
+    - kʼʷ
     - K
     shifted: kʼ
   - type: case
